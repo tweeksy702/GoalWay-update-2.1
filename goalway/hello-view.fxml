@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.*?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="472.0" style="-fx-background-color: fdf0d5;" xmlns="http://javafx.com/javafx/11.0.2" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.goalway.HelloController">
+   <children>
+
+      <Text layoutX="165.0" layoutY="39.0" strokeType="OUTSIDE" strokeWidth="0.0" text="GoalWay">
+         <font>
+            <Font name="Berlin Sans FB Demi Bold" size="34.0" />
+         </font>
+      </Text>
+      <Line endX="371.0" endY="3.814697265625E-6" layoutX="101.0" layoutY="47.0" startX="-101.00000762939453" startY="3.814697265625E-6" />
+      <Text layoutX="206.0" layoutY="74.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Day" textAlignment="CENTER">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </Text>
+      <Text fill="#27b3d6" layoutX="14.0" layoutY="102.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Your tasks:">
+         <font>
+            <Font name="Tahoma Bold" size="18.0" />
+         </font>
+      </Text>
+      <Button layoutX="422.0" layoutY="274.0" mnemonicParsing="false" onAction="#ButtAddTask" text="+">
+         <style>
+            -fx-cursor: hand;
+         </style>
+      </Button>
+
+
+      <Line endX="100.0" layoutX="372.0" layoutY="312.0" startX="-372.0" />
+      <Text layoutX="197.0" layoutY="339.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Month" wrappingWidth="76.86474609375">
+         <font>
+            <Font size="25.0" />
+         </font>
+      </Text>
+      <Text fill="#27b3d6" layoutX="14.0" layoutY="358.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Your tasks:">
+         <font>
+            <Font name="Tahoma Bold" size="18.0" />
+         </font>
+      </Text>
+      <HBox fx:id="taskBox" prefHeight="30.0" prefWidth="200.0" />
+      <Button layoutX="422.0" layoutY="560.0" mnemonicParsing="false" onAction="#ButtAddFullTask" text="+">
+         <style>
+            -fx-cursor: hand;
+         </style>
+      </Button>
+      <VBox fx:id="dayTasksVBox" layoutX="14.0" layoutY="125.0" prefHeight="149.0" prefWidth="408.0">
+
+         <children>
+            <VBox prefHeight="200.0" prefWidth="100.0" />
+         </children></VBox>
+      <VBox fx:id="monthTasksVBox" layoutX="14.0" layoutY="381.0" prefHeight="88.0" prefWidth="408.0" />
+      <VBox prefHeight="200.0" prefWidth="100.0" />
+   </children>
+</AnchorPane>
